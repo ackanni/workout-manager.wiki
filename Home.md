@@ -1,0 +1,2 @@
+- tecnologias previstas
+- descricao e objetivos do projeto
