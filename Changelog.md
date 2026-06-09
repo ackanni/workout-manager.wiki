@@ -1,21 +1,21 @@
 # Changelog
 
-## 2026-06-08
+## 08/06/2026
 
 ### Adicionado
 
 - Criação do repositório Workout Manager
-- Definição das tecnologias
-- Escolha da API ExerciseDB
-- Definição das fases do projeto
 
 ### Concluído
 
+- Definição das tecnologias
+- Escolha da API ExerciseDB
+- Definição das fases do projeto
 - Fase 1.1 - Levantamento de Requisitos
 
 ---
 
-## 2026-06-09
+## 08/06/2026
 
 ### Adicionado
 
@@ -24,3 +24,13 @@
 ### Alterado
 
 - Revisão dos requisitos funcionais
+
+---
+
+## 09/06/2026
+
+### Concluído
+
+- Fase 1.2 - Definição de Regras de Negócio
+
+---
