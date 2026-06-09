@@ -7,16 +7,15 @@
 - Escolha da API ExerciseDB
 - Planejamento das fases
 - Levantamento de requisitos
+- Regras de negócio
 
 ## Em andamento
-
-- Regras de negócio
+- Casos de uso
 
 ## Próximas etapas
 
 ### Fase 1
 - Regras de negócio
-- Casos de uso
 - DER
 - Diagrama de classes
 - Arquitetura
