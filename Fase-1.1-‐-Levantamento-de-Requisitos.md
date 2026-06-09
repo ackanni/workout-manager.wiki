@@ -1,5 +1,11 @@
 # Fase 1.1 - Levantamento de Requisitos
 
+## Objetivo
+
+Este documento define os requisitos da Fase 1 do projeto Workout Manager. Os requisitos levantados nesta etapa descrevem as funcionalidades que o sistema deverá oferecer (Requisitos Funcionais) e as características técnicas e restrições que deverão ser respeitadas durante seu desenvolvimento (Requisitos Não Funcionais).
+
+O objetivo desta fase é estabelecer uma visão clara do escopo inicial do sistema, servindo como base para as etapas de Regras de Negócio, Casos de Uso, Modelagem e Implementação.
+
 ## Requisitos Funcionais (RF)
 
 | Código | Descrição |
