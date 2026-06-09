@@ -11,7 +11,7 @@
 ## Análise
 
 - [[Fase 1.1 ‐ Levantamento de Requisitos]]
-- [[Fase 1.2 - Regras de Negócio]]
+- [[Fase 1.2 ‐ Definição de Regras de Negócio]]
 
 ## Modelagem
 
