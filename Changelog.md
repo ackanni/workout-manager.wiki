@@ -5,32 +5,58 @@
 ### Adicionado
 
 - Criação do repositório Workout Manager
+- Estrutura inicial da Wiki
+- Página de Planejamento do Projeto
+- Página Roadmap
+- Página Changelog
+
+### Definido
+
+- Stack tecnológica inicial
+- Utilização de Java para backend
+- Utilização de SQL para persistência de dados
+- Utilização da API ExerciseDB para catálogo de exercícios
+- Estratégia de desenvolvimento por fases
 
 ### Concluído
 
-- Definição das tecnologias
-- Escolha da API ExerciseDB
-- Definição das fases do projeto
 - Fase 1.1 - Levantamento de Requisitos
-
----
-
-## 08/06/2026
-
-### Adicionado
-
-- Regras de negócio da Fase 1
-
-### Alterado
-
-- Revisão dos requisitos funcionais
 
 ---
 
 ## 09/06/2026
 
+### Adicionado
+
+- Documento de Regras de Negócio
+
+### Alterado
+
+- Revisão e refinamento dos requisitos funcionais
+- Remoção da obrigatoriedade de username
+- Revisão das regras de persistência dos exercícios importados
+
 ### Concluído
 
 - Fase 1.2 - Definição de Regras de Negócio
+
+---
+
+## 10/06/2026
+
+### Adicionado
+
+- Documento de Casos de Uso
+- Diagrama UML de Casos de Uso
+
+### Definido
+
+- Usuário como único ator do sistema
+- Relacionamentos <<extend>> entre edição de treino e gerenciamento de exercícios
+- Relacionamento <<extend>> para visualização de detalhes dos exercícios
+
+### Concluído
+
+- Fase 1.3 - Casos de Uso
 
 ---
