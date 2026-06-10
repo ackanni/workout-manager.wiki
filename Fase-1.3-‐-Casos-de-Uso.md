@@ -28,6 +28,12 @@ Este documento descreve as interações entre os atores e o sistema durante a Fa
 | UC12 | Remover Exercício do Treino | Remove um exercício de um treino. |
 | UC13 | Visualizar Detalhes do Exercício | Exibe nome, descrição, imagem e grupo muscular do exercício. |
 
+## Diagrama de Casos de Uso
+
+
+<img width="766" height="995" alt="CasosDeUso drawio" src="https://github.com/user-attachments/assets/1b3a8d56-83ea-49b9-9c21-dd059534f19e" />
+
+
 ## Situação da Fase
 
 **Status:** Em andamento
