@@ -8,15 +8,17 @@
 - Planejamento das fases
 - Levantamento de requisitos
 - Regras de negócio
+- Casos de uso
 
 ## Em andamento
-- Casos de uso
+
+
 
 ## Próximas etapas
 
-### Fase 1
-- Regras de negócio
 - DER
+
+### Fase 1
 - Diagrama de classes
 - Arquitetura
 
