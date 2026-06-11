@@ -60,3 +60,20 @@
 - Fase 1.3 - Casos de Uso
 
 ---
+
+## 11/06/2026
+
+### Adicionado
+
+- Documento DER
+- Diagrama Entidade-Relacionamento (DER)
+
+### Definido
+
+- Estrutura inicial do banco de dados
+- Entidade associativa TreinoExercicio
+- Armazenamento de carga, séries e repetições por exercício
+
+### Concluído
+
+- Fase 1.4 - DER
