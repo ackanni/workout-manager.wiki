@@ -9,6 +9,7 @@
 - Levantamento de requisitos
 - Regras de negócio
 - Casos de uso
+- Diagrama de classes
 
 ## Em andamento
 
@@ -16,10 +17,9 @@
 
 ## Próximas etapas
 
-- DER
+- Diagrama de classes
 
 ### Fase 1
-- Diagrama de classes
 - Arquitetura
 
 ### Fase 2
