@@ -79,9 +79,7 @@ Esta etapa tem como objetivo identificar as entidades do domínio do sistema, se
 
 ## 1.4.5 - Diagrama Entidade-Relacionamento
 
-> Inserir aqui a imagem exportada do DER.
-
----
+<img width="388" height="787" alt="DER drawio" src="https://github.com/user-attachments/assets/82234158-eea0-407d-be3c-054f0fb18ad1" />
 
 ## Decisões de Projeto
 
