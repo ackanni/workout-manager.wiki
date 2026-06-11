@@ -16,7 +16,7 @@
 ## Modelagem
 
 - [[teste]]
-- [[DER]]
+- [[Fase 1.4 - Diagrama Entidade-Relacionamento]]
 - [[Diagrama de Classes]]
 
 ## Arquitetura
