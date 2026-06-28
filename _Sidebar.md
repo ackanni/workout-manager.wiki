@@ -15,8 +15,8 @@
 
 ## Modelagem
 
-- [[teste]]
-- [[Fase 1.4]]
+- [[Fase 1.3 - Diagrama de Classes de Uso]]
+- [[Fase 1.4 - Diagrama Entidade-Relacionamento]]
 - [[Diagrama de Classes]]
 
 ## Arquitetura
