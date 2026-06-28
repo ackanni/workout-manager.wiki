@@ -16,7 +16,7 @@
 ## Modelagem
 
 - [[Casos de Uso]]
-- [[Diagrama Entidade-Relacionamento]]
+- [[Diagrama Entidade Relacionamento]]
 - [[Diagrama de Classes]]
 
 ## Arquitetura
