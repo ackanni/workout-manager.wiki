@@ -15,8 +15,8 @@
 
 ## Modelagem
 
-- [[Fase 1.3 - Casos de Uso]]
-- [[Fase 1.4 - Diagrama Entidade-Relacionamento]]
+- [[Casos de Uso]]
+- [[Diagrama Entidade-Relacionamento]]
 - [[Diagrama de Classes]]
 
 ## Arquitetura
