@@ -1,3 +1,5 @@
+[[English|Use-Cases-English]] | Português
+
 ## Objetivo
 
 Este documento descreve as interações entre os atores e o sistema durante a Fase 1 do projeto Workout Manager.

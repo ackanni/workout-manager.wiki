@@ -1,3 +1,5 @@
+[[English|Entity-Relationship-Diagram-English]] | Português
+
 # Fase 1.4 - Diagrama Entidade-Relacionamento (DER)
 
 ## Objetivo

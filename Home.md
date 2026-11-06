@@ -1,3 +1,5 @@
+[[English|Home-English]] | Português
+
 # Workout Manager
 
 Sistema web para planejamento e gerenciamento de treinos de academia.

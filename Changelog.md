@@ -1,3 +1,5 @@
+[[English|Changelog-English]] | Português
+
 # Changelog
 
 ## 08/06/2026

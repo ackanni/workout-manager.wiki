@@ -1,3 +1,5 @@
+[[English|Phase-1.1-Requirements-Gathering-English]] | Português
+
 # Fase 1.1 - Levantamento de Requisitos
 
 ## Objetivo

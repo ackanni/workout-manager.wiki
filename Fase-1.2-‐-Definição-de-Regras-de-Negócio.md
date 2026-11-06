@@ -1,3 +1,5 @@
+[[English|Phase-1.2-Business-Rules-English]] | Português
+
 # Fase 1.2 - Definição de Regras de Negócio
 
 ## Objetivo

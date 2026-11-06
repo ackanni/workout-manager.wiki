@@ -1,3 +1,5 @@
+[[English|Project-Planning-English]] | Português
+
 # Planejamento do Projeto
 
 ## Objetivo
